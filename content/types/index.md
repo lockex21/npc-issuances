@@ -9,7 +9,7 @@ Each page below groups issuances by issuance type.
 ## Types
 - [[types/advisory|Advisory]] (25 issuances)
 - [[types/annex|Annex]] (1 issuances)
-- [[types/circular|Circular]] (29 issuances)
+- [[types/circular|Circular]] (30 issuances)
 - [[types/faq|FAQ]] (7 issuances)
 - [[types/joint-advisory|Joint Advisory]] (1 issuances)
 - [[types/joint-memorandum-circular|Joint Memorandum Circular]] (3 issuances)

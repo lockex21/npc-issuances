@@ -7,6 +7,7 @@ draft: false
 All generated notes tagged as **Circular**.
 
 ## Notes
+- [[issuances/2026/updated-guidelines-on-the-conduct-of-privacy-impact-assessment|Npc Circular No. 2026-01: Updated Guidelines on the Conduct of Privacy Impact Assessment]]
 - [[issuances/2025/guidelines-on-the-processing-of-personal-data-collected-using-body-worn-cameras|Circular No. 2025-01: Guidelines on the Processing of Personal Data Collected Using Body-Worn Cameras]]
 - [[issuances/2024/closed-circuit-television-cctv-systems|Circular No. 2024-02: Closed-Circuit Television (CCTV) Systems]]
 - [[issuances/2024/amendments-to-certain-provisions-of-the-2021-rules-of-procedure-of-the-national-privacy-commission|Circular No. 2024-01: Amendments to Certain Provisions of the 2021 Rules of Procedure of the National Privacy Commission]]

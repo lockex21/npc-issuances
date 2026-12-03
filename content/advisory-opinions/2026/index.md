@@ -7,6 +7,10 @@ draft: false
 Advisory opinions issued by the NPC in 2026.
 
 ## Opinions
+- [[advisory-opinions/2026/advisory-opinion-no-2026-013-disclosure-of-cctv-footage-to-law-enforcement-officers-during-hot-pursuit|NPC Advisory Opinion No. 2026-013 — Disclosure of CCTV Footage to Law Enforcement Officers During Hot Pursuit]]
+- [[advisory-opinions/2026/advisory-opinion-no-2026-012-bureau-of-internal-revenue-s-access-to-records-of-condominium-unit-owners|NPC Advisory Opinion No. 2026-012 — Bureau of Internal Revenue’s Access to Records of Condominium Unit Owners]]
+- [[advisory-opinions/2026/advisory-opinion-no-2026-011-access-to-list-of-deceased-members-for-insurance-claims|NPC Advisory Opinion No. 2026-011 — Access to List of Deceased Members for Insurance Claims]]
+- [[advisory-opinions/2026/advisory-opinion-no-2026-010-creation-of-a-shared-industry-blacklist-database-for-the-private-express-and-messengerial-industry|NPC Advisory Opinion No. 2026-010 — Creation of a Shared Industry Blacklist Database for the Private Express and Messengerial Industry]]
 - [[advisory-opinions/2026/advisory-opinion-no-2026-001-npc-advisory-opinion-no-2026-001|NPC Advisory Opinion No. 2026-001 — Collection of Government Employee Data by PAGCOR for Enforcement of Casino Entry Prohibition]]
 - [[advisory-opinions/2026/advisory-opinion-no-2026-002-npc-advisory-opinion-no-2026-002-redacted|Advisory Opinion No. 2026-002 — REQUESTS FOR PERSONAL DATA FROM GOVERNMENT AGENCIES]]
 - [[advisory-opinions/2026/advisory-opinion-no-2026-003-npc-advisory-opinion-no-2026-003-redacted|NPC Advisory Opinion No. 2026-003 — Disclosure of Landowner Names in Property Identification Maps]]

@@ -10,6 +10,7 @@ Auto-generated topic cluster for **Breach Notification**, covering the full corp
 - [[laws/implementing-rules-and-regulations-of-the-data-privacy-act-of-2012|Implementing Rules and Regulations of the Data Privacy Act of 2012]]
 
 ## Issuances
+- [[issuances/2026/updated-guidelines-on-the-conduct-of-privacy-impact-assessment|Updated Guidelines on the Conduct of Privacy Impact Assessment]]
 - [[issuances/2026/grant-of-additional-period-to-submit-annual-security-incident-reports-for-the-year-2025|Grant of Additional Period to Submit Annual Security Incident Reports for the Year 2025]]
 - [[issuances/2026/clarification-on-the-submission-of-personal-data-breach-notification-through-data-breach-notification-management-system|Clarification on the Submission of Personal Data Breach Notification through Data Breach Notification Management System (Advisory No. 2026-02)]]
 - [[issuances/2024/guidelines-on-child-oriented-transparency|Guidelines on Child-Oriented Transparency (Advisory No. 2024-03)]]
@@ -36,6 +37,7 @@ Auto-generated topic cluster for **Breach Notification**, covering the full corp
 - [[advisory-opinions/2017/advisory-opinion-no-2017-017-npc-advisoryopinionno-2017-017|NPC Advisory Opinion No. 2017-017 — Clarifications on the Data Privacy Act of 2012 and its Implementing Rules and Regulations]]
 
 ## Decisions
+- [[decisions/2025/npc-22-046-cla-v-gbo|NPC 22-046: CLA v. GBO]]
 - [[decisions/2019/npc-19-1438-vmjr-v-ebo|NPC 19-1438: VMJR v. EBO]]
 - [[decisions/2025/npc-21-082-mba-vs-gofluent-philippines-inc|NPC 21-082: MBA vs. GoFluent Philippines, Inc.]]
 - [[decisions/2014/npc-22-117-cjj-vs-jjs-and-jb|NPC 22-117: CJJ vs. JJS and JB]]
@@ -63,6 +65,7 @@ Auto-generated topic cluster for **Breach Notification**, covering the full corp
 - [[decisions/2019/08-15-2019-in-re-data-breach-involving-the-comelec-data-processing-system-in-wao-lanao-del-sur|NPC CID 17-002: In Re Data Breach Involving the COMELEC Data Processing System in Wao, Lanao del Sur]]
 
 ## Resolutions
+- [[resolutions/2026/npc-bn-19-110-in-re-renaissance-hotels-international-corporation-limited|NPC BN 19-110: In re: Renaissance Hotels International Corporation Limited]]
 - [[resolutions/2025/npc-bn-18-094-in-re-orica-australia-pty-ltd|NPC BN 18-094: In re: Orica Australia Pty. Ltd.]]
 - [[resolutions/2025/npc-bn-18-247-in-re-card-sme-bank-inc|NPC BN 18-247: In re: Card SME Bank Inc.]]
 - [[resolutions/2025/npc-bn-18-146-in-re-comelec-la-paz-abra|NPC BN 18-146: In re: COMELEC, La Paz, Abra]]
@@ -171,6 +174,7 @@ Auto-generated topic cluster for **Breach Notification**, covering the full corp
 - [[resolutions/2019/cid-bn-17-036-previously-cid-bn-18-0174-in-re-2016-uber-data-breach|CID BN No. 17-036: In re: 2016 Uber Data Breach]]
 
 ## Orders
+- [[orders/2026/npc-bn-25-370-in-re-pearl-energy-philippines-operating-inc|NPC BN 25-370: In re: Pearl Energy Philippines Operating, Inc.]]
 - [[orders/2024/npc-bn-18-095-in-re-dmci-project-developers-inc|NPC BN 18-095: In re: DMCI Project Developers, Inc.]]
 - [[orders/2024/npc-bn-18-206-in-re-pldt-inc|NPC BN 18-206: In re: PLDT Inc.]]
 - [[orders/2024/npc-bn-18-097-in-re-department-of-social-welfare-and-development-mimaropa-field-office|NPC BN 18-097: In re: Department of Social Welfare and Development - MIMAROPA Field Office]]

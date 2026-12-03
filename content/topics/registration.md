@@ -44,6 +44,9 @@ Auto-generated topic cluster for **Registration**, covering the full corpus of l
 - [[advisory-opinions/2017/advisory-opinion-no-2017-017-npc-advisoryopinionno-2017-017|NPC Advisory Opinion No. 2017-017 — Clarifications on the Data Privacy Act of 2012 and its Implementing Rules and Regulations]]
 - [[advisory-opinions/2017/advisory-opinion-no-2017-013-npc-advisoryopinionno-2017-013|NPC Advisory Opinion No. 2017-013 — Data Sharing; Definition of Commercial Purposes; Data Protection Officer]]
 
+## Decisions
+- [[decisions/2025/npc-19-1470-rpr-v-jollibee-foods-corporation|NPC 19-1470: RPR v. Jollibee Foods Corporation]]
+
 ## Resolutions
 - [[resolutions/2025/npc-bn-18-094-in-re-orica-australia-pty-ltd|NPC BN 18-094: In re: Orica Australia Pty. Ltd.]]
 - [[resolutions/2018/npc-18-151-in-re-western-union-services-philippines-inc|NPC BN 18-151: In re: Western Union Services (Philippines), Inc.]]

@@ -21,6 +21,7 @@ Auto-generated topic cluster for **Fees And Payments**, covering the full corpus
 - [[advisory-opinions/2017/advisory-opinion-no-2017-007-npc-advisoryopinionno-2017-007|NPC Advisory Opinion No. 2017-007 — Consent, Collection of Fees for Right to Access, and Incidental Collection of Personal Data]]
 
 ## Resolutions
+- [[resolutions/2026/npc-19-1470-rpr-v-jollibee-foods-corporation|NPC 19-1470: RPR v. Jollibee Foods Corporation]]
 - [[resolutions/2024/npc-21-085-in-re-jaa-vs-rb|NPC 21-085: JAA v. RB]]
 
 ## Orders

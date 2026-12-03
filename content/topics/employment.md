@@ -18,6 +18,7 @@ Auto-generated topic cluster for **Employment**, covering the full corpus of law
 - [[issuances/2020/guidelines-on-the-monitoring-and-evaluation-m-e-of-the-use-of-telemedicine-in-covid-19-response|Guidelines on the Monitoring and Evaluation (M&E) of the Use of Telemedicine in COVID-19 Response (Joint Memorandum Circular No. 2020-0003)]]
 
 ## Advisory Opinions
+- [[advisory-opinions/2026/advisory-opinion-no-2026-010-creation-of-a-shared-industry-blacklist-database-for-the-private-express-and-messengerial-industry|NPC Advisory Opinion No. 2026-010 — Creation of a Shared Industry Blacklist Database for the Private Express and Messengerial Industry]]
 - [[advisory-opinions/2026/advisory-opinion-no-2026-009-request-for-guidance-on-barangay-bel-air-ordinance-requiring-cctv-systems-with-audio-recording-capability|NPC Advisory Opinion No. 2026-009 — Request for Guidance on Barangay Bel-Air Ordinance Requiring CCTV Systems with Audio Recording Capability]]
 - [[advisory-opinions/2026/advisory-opinion-no-2026-008-eligibility-for-participation-in-the-apec-cbpr-system-and-compliance-with-lgu-health-permit-requirements-involving-employee-personal-data|NPC Advisory Opinion No. 2026-008 — Eligibility for Participation in the APEC CBPR System and Compliance with LGU Health Permit Requirements Involving Employee Personal Data]]
 - [[advisory-opinions/2026/advisory-opinion-no-2026-001-npc-advisory-opinion-no-2026-001|NPC Advisory Opinion No. 2026-001 — Collection of Government Employee Data by PAGCOR for Enforcement of Casino Entry Prohibition]]
@@ -112,7 +113,9 @@ Auto-generated topic cluster for **Employment**, covering the full corpus of law
 - [[decisions/2019/npc-17-047-jv-vs-jr|NPC 17-047: JV v. JR]]
 
 ## Resolutions
+- [[resolutions/2026/npc-bn-19-110-in-re-renaissance-hotels-international-corporation-limited|NPC BN 19-110: In re: Renaissance Hotels International Corporation Limited]]
 - [[resolutions/2025/npc-bn-18-094-in-re-orica-australia-pty-ltd|NPC BN 18-094: In re: Orica Australia Pty. Ltd.]]
+- [[resolutions/2025/npc-23-054-npc-23-055-npc-23-056-ewt-v-etb-ewt-v-lac-ewt-v-rbd|NPC 23-054, NPC 23-055, NPC 23-056: EWT v. ETB; EWT v. LAC; EWT v. RBD]]
 - [[resolutions/2022/npc-bn-18-054-in-re-department-of-education-calamba|NPC BN 18-054: In re: Department of Education – Calamba]]
 - [[resolutions/2018/npc-bn-18-143-in-re-myhealth-clinic|NPC BN 18-143: In re: MyHealth Clinic]]
 - [[resolutions/2024/npc-24-005-in-re-rvb-v-jtl|NPC 24-005: RVB v. JTL]]

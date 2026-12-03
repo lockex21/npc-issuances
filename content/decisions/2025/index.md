@@ -7,6 +7,8 @@ draft: false
 Generated notes for **2025** NPC decisions.
 
 ## Notes
+- [[decisions/2025/npc-22-046-cla-v-gbo|NPC 22-046: CLA v. GBO]]
+- [[decisions/2025/npc-19-1470-rpr-v-jollibee-foods-corporation|NPC 19-1470: RPR v. Jollibee Foods Corporation]]
 - [[decisions/2025/npc-24-006-hcn-vs-dbo|NPC 24-006: HCN vs. DBO]]
 - [[decisions/2025/npc-19-1234-fcg-v-unipeso-lending-company-inc-handy-loan|NPC 19-1234: FCG v. Unipeso Lending Company Inc. (Handy Loan)]]
 - [[decisions/2019/npc-19-1438-vmjr-v-ebo|NPC 19-1438: VMJR v. EBO]]

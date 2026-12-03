@@ -95,6 +95,7 @@ Auto-generated topic cluster for **Consent**, covering the full corpus of laws, 
 
 ## Decisions
 - [[decisions/2025/npc-24-006-hcn-vs-dbo|NPC 24-006: HCN vs. DBO]]
+- [[decisions/2025/npc-22-046-cla-v-gbo|NPC 22-046: CLA v. GBO]]
 - [[decisions/2025/npc-21-082-mba-vs-gofluent-philippines-inc|NPC 21-082: MBA vs. GoFluent Philippines, Inc.]]
 - [[decisions/2014/npc-22-117-cjj-vs-jjs-and-jb|NPC 22-117: CJJ vs. JJS and JB]]
 - [[decisions/2024/npc-20-287-heb-vs-da|NPC 20-287: HEB v. DA]]

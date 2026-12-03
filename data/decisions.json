@@ -1,6 +1,6 @@
 {
   "source_page": "http://privacy.gov.ph/decisions-2/",
-  "count": 101,
+  "count": 103,
   "records": [
     {
       "title": "NPC 24-006: HCN vs. DBO",
@@ -2255,6 +2255,48 @@
       "text_path": "cache/decisions/text/cid-17-k-004-ibc-v-pbi-decision-pseudonymized-7aug2020-abj1-792d364ce7.txt",
       "markdown_path": "content/decisions/2017/ibc-vs-pbi.md",
       "excerpt": "complainant did not receive a reply on his letter of protest as well as a Decision"
+    },
+    {
+      "title": "NPC 22-046: CLA v. GBO",
+      "short_title": "CLA v. GBO",
+      "reference_label": "NPC 22-046",
+      "source_url": "https://privacy.gov.ph/wp-content/uploads/2026/11/2025.08.04-Decision-NPC-22-046-CLA-v.-GBO.pdf",
+      "source_tags_raw": " Malicious disclosure, Unauthorized disclosure, Jurisdiction, Malice or bad faith, Unwarranted of false information, Personal information controller, Nominal damages",
+      "source_tags": [
+        "Malicious disclosure, Unauthorized disclosure, Jurisdiction, Malice or bad faith, Unwarranted of false information, Personal information controller, Nominal damages"
+      ],
+      "issue_date": "04 August 2025",
+      "issue_date_iso": "2025-08-04",
+      "published_time": null,
+      "published_time_iso": null,
+      "page_count": 28,
+      "year": "2025",
+      "slug": "npc-22-046-cla-v-gbo",
+      "raw_text_path": "cache/decisions/text_raw/2025-08-04-decision-npc-22-046-cla-v-gbo-9e4d3aaa84.txt",
+      "text_path": "cache/decisions/text/2025-08-04-decision-npc-22-046-cla-v-gbo-9e4d3aaa84.txt",
+      "markdown_path": "content/decisions/2025/npc-22-046-cla-v-gbo.md",
+      "excerpt": "Decision dated 04 August 2025 in CLA v. GBO (NPC 22-046)."
+    },
+    {
+      "title": "NPC 19-1470: RPR v. Jollibee Foods Corporation",
+      "short_title": "RPR v. Jollibee Foods Corporation",
+      "reference_label": "NPC 19-1470",
+      "source_url": "https://privacy.gov.ph/wp-content/uploads/2026/11/2025.08.04_Decision_NPC-19-1470-RPR-v-Jollibee-Food-Corporation.pdf",
+      "source_tags_raw": " Section 16(c) - Right to Access Personal Data, Section 3(g) - Indentifiable Voice Recording as Personal Information, Section 18 of the DPA IRR - Transparency and Proportionality, Exhausion of Administrative Remedies, Processing of Customer Call Service Recordings, Data Privacy in Fast-Food and Food Delivery Services",
+      "source_tags": [
+        "Section 16(c) - Right to Access Personal Data, Section 3(g) - Indentifiable Voice Recording as Personal Information, Section 18 of the DPA IRR - Transparency and Proportionality, Exhausion of Administrative Remedies, Processing of Customer Call Service Recordings, Data Privacy in Fast-Food and Food Delivery Services"
+      ],
+      "issue_date": "04 August 2025",
+      "issue_date_iso": "2025-08-04",
+      "published_time": null,
+      "published_time_iso": null,
+      "page_count": 27,
+      "year": "2025",
+      "slug": "npc-19-1470-rpr-v-jollibee-foods-corporation",
+      "raw_text_path": "cache/decisions/text_raw/2025-08-04-decision-npc-19-1470-rpr-v-jollibee-food-corporation-1567271a58.txt",
+      "text_path": "cache/decisions/text/2025-08-04-decision-npc-19-1470-rpr-v-jollibee-food-corporation-1567271a58.txt",
+      "markdown_path": "content/decisions/2025/npc-19-1470-rpr-v-jollibee-foods-corporation.md",
+      "excerpt": "Decision dated 04 August 2025 in RPR v. Jollibee Foods Corporation (NPC 19-1470)."
     }
   ]
 }

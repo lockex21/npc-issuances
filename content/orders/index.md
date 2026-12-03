@@ -6,10 +6,11 @@ draft: false
 
 Generated notes for the NPC orders corpus from the official website.
 
-- Corpus size: **73** orders
+- Corpus size: **74** orders
 - Source page: http://privacy.gov.ph/orders-2/
 
 ## Years
+- [[orders/2026/index|2026]] (1 orders)
 - [[orders/2025/index|2025]] (1 orders)
 - [[orders/2024/index|2024]] (7 orders)
 - [[orders/2023/index|2023]] (18 orders)

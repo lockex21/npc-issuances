@@ -1,6 +1,6 @@
 {
   "source_url": "https://privacy.gov.ph/pips-and-pics/advisories-circulars/",
-  "issuance_count": 66,
+  "issuance_count": 67,
   "issuances": [
     {
       "title": "FAQs on the Guidelines on Administrative Fines",
@@ -845,7 +845,8 @@
       ],
       "incoming_refs": [
         "faq-security-of-personal-data-in-the-government-and-the-private-sector",
-        "guidelines-on-data-scraping-of-publicly-available-personal-data"
+        "guidelines-on-data-scraping-of-publicly-available-personal-data",
+        "updated-guidelines-on-the-conduct-of-privacy-impact-assessment"
       ],
       "content_path": "content/issuances/2023/security-of-personal-data-in-the-government-and-the-private-sector.md",
       "notes_path": "content/notes/2023/security-of-personal-data-in-the-government-and-the-private-sector.md",
@@ -1148,7 +1149,8 @@
         "registration-of-data-processing-systems"
       ],
       "incoming_refs": [
-        "annex-1"
+        "annex-1",
+        "updated-guidelines-on-the-conduct-of-privacy-impact-assessment"
       ],
       "content_path": "content/issuances/2022/registration-of-personal-data-processing-system-notification-regarding-automated-decision-making-or-profiling-designation-of-data-protection-officer-and-the-national-privacy-commission-seal-of-registration.md",
       "notes_path": "content/notes/2022/registration-of-personal-data-processing-system-notification-regarding-automated-decision-making-or-profiling-designation-of-data-protection-officer-and-the-national-privacy-commission-seal-of-registration.md",
@@ -2305,7 +2307,8 @@
       ],
       "outgoing_refs": [],
       "incoming_refs": [
-        "guidelines-on-privacy-engineering-in-systems-life-cycle-processes"
+        "guidelines-on-privacy-engineering-in-systems-life-cycle-processes",
+        "updated-guidelines-on-the-conduct-of-privacy-impact-assessment"
       ],
       "content_path": "content/issuances/2017/guidelines-on-privacy-impact-assessments.md",
       "notes_path": "content/notes/2017/guidelines-on-privacy-impact-assessments.md",
@@ -2575,6 +2578,49 @@
       "content_path": "content/issuances/2026/grant-of-additional-period-to-submit-annual-security-incident-reports-for-the-year-2025.md",
       "notes_path": "content/notes/2026/grant-of-additional-period-to-submit-annual-security-incident-reports-for-the-year-2025.md",
       "source_note_path": "content/sources/2026/grant-of-additional-period-to-submit-annual-security-incident-reports-for-the-year-2025.md",
+      "ocr_used": false
+    },
+    {
+      "title": "Updated Guidelines on the Conduct of Privacy Impact Assessment",
+      "reference_label": "NPC Circular No. 2026-01",
+      "source_url": "https://privacy.gov.ph/wp-content/uploads/2026/11/24-Nov-2026-Circular-Updated-Guidelines-on-the-Conduct-of-PIA-newspaper-pub.pdf",
+      "pdf_path": "cache/pdfs/24-Nov-2026-Circular-Updated-Guidelines-on-the-Conduct-of-PIA-newspaper-pub.pdf",
+      "text_path": "cache/text/24-Nov-2026-Circular-Updated-Guidelines-on-the-Conduct-of-PIA-newspaper-pub.txt",
+      "raw_text_path": "cache/text_raw/24-Nov-2026-Circular-Updated-Guidelines-on-the-Conduct-of-PIA-newspaper-pub.txt",
+      "slug": "updated-guidelines-on-the-conduct-of-privacy-impact-assessment",
+      "year": "2026",
+      "kind": "Circular",
+      "canonical_reference": "circular no. 2026-01",
+      "aliases": [
+        "circular no. 2026-01",
+        "npc circular no. 2026-01",
+        "updated guidelines on the conduct of privacy impact assessment"
+      ],
+      "tags": [
+        "issuance",
+        "type/circular",
+        "year/2026",
+        "topic/privacy-impact-assessment"
+      ],
+      "excerpt": "Updated guidelines on the conduct of privacy impact assessment, with Annex A containing the recommended PIA template.",
+      "issue_date": "24 November 2026",
+      "issue_date_iso": "2026-11-24",
+      "page_count": 20,
+      "citations": [
+        "advisory no. 2017-03",
+        "circular no. 2022-04",
+        "circular no. 2023-06",
+        "circular no. 2026-01"
+      ],
+      "outgoing_refs": [
+        "guidelines-on-privacy-impact-assessments",
+        "registration-of-personal-data-processing-system-notification-regarding-automated-decision-making-or-profiling-designation-of-data-protection-officer-and-the-national-privacy-commission-seal-of-registration",
+        "security-of-personal-data-in-the-government-and-the-private-sector"
+      ],
+      "incoming_refs": [],
+      "content_path": "content/issuances/2026/updated-guidelines-on-the-conduct-of-privacy-impact-assessment.md",
+      "notes_path": "content/notes/2026/updated-guidelines-on-the-conduct-of-privacy-impact-assessment.md",
+      "source_note_path": "content/sources/2026/updated-guidelines-on-the-conduct-of-privacy-impact-assessment.md",
       "ocr_used": false
     }
   ]

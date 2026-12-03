@@ -1,7 +1,7 @@
 {
   "source_basis": "Tags printed in the source advisory-opinion PDF footnotes; no inferred topics.",
   "coverage_note": "The earliest located PDF tags are in Advisory Opinion No. 2018-073. Late-2018 use is intermittent; only opinions with real printed tag terms are listed.",
-  "record_count": 247,
+  "record_count": 251,
   "records_by_year": {
     "2018": 7,
     "2019": 46,
@@ -11,7 +11,7 @@
     "2023": 25,
     "2024": 19,
     "2025": 17,
-    "2026": 9
+    "2026": 13
   },
   "excluded_placeholders": [
     "Advisory Opinion No. 2023-016"
@@ -2562,6 +2562,54 @@
         "retention period",
         "law enforcement requests",
         "personal information controller"
+      ]
+    },
+    {
+      "reference_label": "Advisory Opinion No. 2026-010",
+      "tags": [
+        "sensitive personal information",
+        "blacklisting",
+        "Section 13(f)",
+        "establishment of legal claims",
+        "identification of the claim",
+        "legitimate interest",
+        "employment verification",
+        "proportionality"
+      ]
+    },
+    {
+      "reference_label": "Advisory Opinion No. 2026-011",
+      "tags": [
+        "insurance claims",
+        "lawful processing",
+        "access to personal data",
+        "deceased persons",
+        "data sharing",
+        "proportionality",
+        "obligations"
+      ]
+    },
+    {
+      "reference_label": "Advisory Opinion No. 2026-012",
+      "tags": [
+        "Access to personal information",
+        "mandate",
+        "proportionality"
+      ]
+    },
+    {
+      "reference_label": "Advisory Opinion No. 2026-013",
+      "tags": [
+        "CCTV footage",
+        "law enforcement",
+        "hot pursuit",
+        "third-party access request",
+        "disclosure",
+        "affirmative declaration",
+        "electronic documents",
+        "proportionality",
+        "security measures",
+        "accountability"
       ]
     }
   ]

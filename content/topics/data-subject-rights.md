@@ -11,6 +11,7 @@ Auto-generated topic cluster for **Data Subject Rights**, covering the full corp
 - [[laws/data-privacy-act-of-2012|Data Privacy Act of 2012 (Republic Act No. 10173)]]
 
 ## Issuances
+- [[issuances/2026/updated-guidelines-on-the-conduct-of-privacy-impact-assessment|Updated Guidelines on the Conduct of Privacy Impact Assessment]]
 - [[issuances/2025/guidelines-on-privacy-engineering-in-systems-life-cycle-processes|Guidelines on Privacy Engineering in Systems Life Cycle Processes (Advisory No. 2025-02)]]
 - [[issuances/2025/guidelines-on-the-processing-of-personal-data-collected-using-body-worn-cameras|Guidelines on the Processing of Personal Data Collected Using Body-Worn Cameras (Circular No. 2025-01)]]
 - [[issuances/2024/guidelines-on-the-application-of-republic-act-no-10173-or-the-data-privacy-act-of-2012-dpa-its-implementing-rules-and-regulations-and-the-issuances-of-the-commission-to-artificial-intelligence-systems-processing-personal-data|Guidelines on the Application of Republic Act No. 10173 or the Data Privacy Act of 2012 (DPA), its Implementing Rules and Regulations, and the Issuances of the Commission to Artificial Intelligence Systems Processing Personal Data (Advisory No. 2024-04)]]
@@ -78,6 +79,7 @@ Auto-generated topic cluster for **Data Subject Rights**, covering the full corp
 - [[advisory-opinions/2017/advisory-opinion-no-2017-001-npc-advisoryopinionno-2017-001|NPC Advisory Opinion No. 2017-001 — Registration of Processing System for Online Businesses; Deletion of Data and Clarification on Section 19(E)(2) of the IRR]]
 
 ## Decisions
+- [[decisions/2025/npc-19-1470-rpr-v-jollibee-foods-corporation|NPC 19-1470: RPR v. Jollibee Foods Corporation]]
 - [[decisions/2024/npc-22-066-als-vs-allied-bank-now-philippine-national-bank|NPC 22-066: ALS v. Allied Bank (Now Philippine National Bank)]]
 - [[decisions/2022/npc-22-064-and-npc-22-065-als-vs-planters-bank-and-als-vs-china-bank-savings|NPC 22-064 and NPC 22-065: ALS v. Planters Bank and ALS v. China Bank Savings]]
 - [[decisions/2022/npc-22-175-mea-vs-mu|NPC 22-175: MEA v. MU]]

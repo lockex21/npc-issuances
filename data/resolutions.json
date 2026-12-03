@@ -1,6 +1,6 @@
 {
   "source_page": "http://privacy.gov.ph/resolutions/",
-  "count": 147,
+  "count": 152,
   "records": [
     {
       "title": "CID CDO 25-001: World App — Motion for Clarification (30 January 2026)",
@@ -3211,6 +3211,109 @@
       "text_path": "cache/resolutions/text/npc-17-003-mfs-v-jrr-jss-resolution-pseudonymized-7aug2020-abj1-47d3fae222.txt",
       "markdown_path": "content/resolutions/2019/07-25-2019-mfs-vs-rjj-and-sjj.md",
       "excerpt": "07-25-2019: MFS vs. RJJ AND SJJ"
+    },
+    {
+      "title": "NPC 20-297: CTG v. G-Xchange, Inc. and Globe Telecom, Inc.",
+      "short_title": "CTG v. G-Xchange, Inc. and Globe Telecom, Inc.",
+      "reference_label": "NPC 20-297",
+      "source_url": "https://privacy.gov.ph/wp-content/uploads/2026/11/2025.07.03.-Resolution-NPC-20-297-CTG-v.-G-Xchange-Inc.-and-Globe-Telecom-Inc.pdf",
+      "source_tags_raw": "",
+      "source_tags": [],
+      "issue_date": "03 July 2025",
+      "issue_date_iso": "2025-07-03",
+      "published_time": null,
+      "published_time_iso": null,
+      "page_count": 8,
+      "year": "2025",
+      "slug": "npc-20-297-ctg-v-g-xchange-inc-and-globe-telecom-inc",
+      "raw_text_path": "cache/resolutions/text_raw/2025-07-03-resolution-npc-20-297-ctg-v-g-xchange-inc-and-globe-telecom-inc-c7e751fd72.txt",
+      "text_path": "cache/resolutions/text/2025-07-03-resolution-npc-20-297-ctg-v-g-xchange-inc-and-globe-telecom-inc-c7e751fd72.txt",
+      "markdown_path": "content/resolutions/2025/npc-20-297-ctg-v-g-xchange-inc-and-globe-telecom-inc.md",
+      "excerpt": "Resolution dated 03 July 2025 in CTG v. G-Xchange, Inc. and Globe Telecom, Inc. (NPC 20-297)."
+    },
+    {
+      "title": "NPC 23-054, NPC 23-055, NPC 23-056: EWT v. ETB; EWT v. LAC; EWT v. RBD",
+      "short_title": "EWT v. ETB; EWT v. LAC; EWT v. RBD",
+      "reference_label": "NPC 23-054, NPC 23-055, NPC 23-056",
+      "source_url": "https://privacy.gov.ph/wp-content/uploads/2026/11/2025.05.08-Resolution-NPC-23-054-23-055-23-056-Resolution-EWT-vs.-ETB-EWT-vs.-LAC-EWT-vs.-RBD.pdf",
+      "source_tags_raw": "In Re: EWT vs. ETB, EWT vs. LAC, EWT vs. RBD Legitimate purpose Motion for Reconsideration, Personal Data Sheet, Section 25, Unauthorized Processing, Section 28, Processing of Personal Information and Sensitive Personal Information for Unauthorized Purposes, Section 31, Malicious Disclosure, Section 32, Unauthorized Disclosure Proportionality, Nominal Damages",
+      "source_tags": [
+        "In Re: EWT vs. ETB, EWT vs. LAC, EWT vs. RBD Legitimate purpose Motion for Reconsideration, Personal Data Sheet, Section 25, Unauthorized Processing, Section 28, Processing of Personal Information and Sensitive Personal Information for Unauthorized Purposes, Section 31, Malicious Disclosure, Section 32, Unauthorized Disclosure Proportionality, Nominal Damages"
+      ],
+      "issue_date": "08 May 2025",
+      "issue_date_iso": "2025-05-08",
+      "published_time": null,
+      "published_time_iso": null,
+      "page_count": 22,
+      "year": "2025",
+      "slug": "npc-23-054-npc-23-055-npc-23-056-ewt-v-etb-ewt-v-lac-ewt-v-rbd",
+      "raw_text_path": "cache/resolutions/text_raw/2025-05-08-resolution-npc-23-054-23-055-23-056-resolution-ewt-vs-etb-ewt-vs-lac-ewt-vs-rbd-3b53dee091.txt",
+      "text_path": "cache/resolutions/text/2025-05-08-resolution-npc-23-054-23-055-23-056-resolution-ewt-vs-etb-ewt-vs-lac-ewt-vs-rbd-3b53dee091.txt",
+      "markdown_path": "content/resolutions/2025/npc-23-054-npc-23-055-npc-23-056-ewt-v-etb-ewt-v-lac-ewt-v-rbd.md",
+      "excerpt": "Resolution dated 08 May 2025 in EWT v. ETB; EWT v. LAC; EWT v. RBD (NPC 23-054, NPC 23-055, NPC 23-056)."
+    },
+    {
+      "title": "NPC 19-1470: RPR v. Jollibee Foods Corporation",
+      "short_title": "RPR v. Jollibee Foods Corporation",
+      "reference_label": "NPC 19-1470",
+      "source_url": "https://privacy.gov.ph/wp-content/uploads/2026/11/2026.04.28_Resolution_NPC-19-470-RPR-vs-Jollibee-Food-Corporation.pdf",
+      "source_tags_raw": "In Re: RPR v. Jollibee Foods Corporation Motion for Reconsideration, Section 2, NPC Circular No. 2023-01 - Fees Payable in Advance, Late Payment of Filing Fees",
+      "source_tags": [
+        "In Re: RPR v. Jollibee Foods Corporation Motion for Reconsideration, Section 2, NPC Circular No. 2023-01 - Fees Payable in Advance, Late Payment of Filing Fees"
+      ],
+      "issue_date": "28 April 2026",
+      "issue_date_iso": "2026-04-28",
+      "published_time": null,
+      "published_time_iso": null,
+      "page_count": 11,
+      "year": "2026",
+      "slug": "npc-19-1470-rpr-v-jollibee-foods-corporation",
+      "raw_text_path": "cache/resolutions/text_raw/2026-04-28-resolution-npc-19-470-rpr-vs-jollibee-food-corporation-67b8cd1b93.txt",
+      "text_path": "cache/resolutions/text/2026-04-28-resolution-npc-19-470-rpr-vs-jollibee-food-corporation-67b8cd1b93.txt",
+      "markdown_path": "content/resolutions/2026/npc-19-1470-rpr-v-jollibee-foods-corporation.md",
+      "excerpt": "Resolution dated 28 April 2026 in RPR v. Jollibee Foods Corporation (NPC 19-1470)."
+    },
+    {
+      "title": "NPC BN 19-110: In re: Renaissance Hotels International Corporation Limited",
+      "short_title": "In re: Renaissance Hotels International Corporation Limited",
+      "reference_label": "NPC BN 19-110",
+      "source_url": "https://privacy.gov.ph/wp-content/uploads/2026/11/2026.02.25_Resolution_NPC-BN-19-110-In-re-Renaissance-Hotels-International-Corporation-Limited.pdf",
+      "source_tags_raw": "In Re: Renaissance Hotels International Corporation Limited Data Breach, Personal Breach Management (NPC Circular No. 16-03), Mandatory Breach Notification, Loss of Control over Personal Data, Real Risk of Serious Harm",
+      "source_tags": [
+        "In Re: Renaissance Hotels International Corporation Limited Data Breach, Personal Breach Management (NPC Circular No. 16-03), Mandatory Breach Notification, Loss of Control over Personal Data, Real Risk of Serious Harm"
+      ],
+      "issue_date": "25 February 2026",
+      "issue_date_iso": "2026-02-25",
+      "published_time": null,
+      "published_time_iso": null,
+      "page_count": 14,
+      "year": "2026",
+      "slug": "npc-bn-19-110-in-re-renaissance-hotels-international-corporation-limited",
+      "raw_text_path": "cache/resolutions/text_raw/2026-02-25-resolution-npc-bn-19-110-in-re-renaissance-hotels-international-corporation-limited-07b22fd1cd.txt",
+      "text_path": "cache/resolutions/text/2026-02-25-resolution-npc-bn-19-110-in-re-renaissance-hotels-international-corporation-limited-07b22fd1cd.txt",
+      "markdown_path": "content/resolutions/2026/npc-bn-19-110-in-re-renaissance-hotels-international-corporation-limited.md",
+      "excerpt": "Resolution dated 25 February 2026 in In re: Renaissance Hotels International Corporation Limited (NPC BN 19-110)."
+    },
+    {
+      "title": "NPC 23-052: VSC v. Asia United Bank Corporation (AUB)",
+      "short_title": "VSC v. Asia United Bank Corporation (AUB)",
+      "reference_label": "NPC 23-052",
+      "source_url": "https://privacy.gov.ph/wp-content/uploads/2026/11/2026.02.25_Resolution_NPC-23-052-VSC-vs.-AUB.pdf",
+      "source_tags_raw": "In Re: VSC vs AUB Bank, Manifestation, Entry of Judgement, Petition for Review, Address, Filing",
+      "source_tags": [
+        "In Re: VSC vs AUB Bank, Manifestation, Entry of Judgement, Petition for Review, Address, Filing"
+      ],
+      "issue_date": "25 February 2026",
+      "issue_date_iso": "2026-02-25",
+      "published_time": null,
+      "published_time_iso": null,
+      "page_count": 4,
+      "year": "2026",
+      "slug": "npc-23-052-vsc-v-asia-united-bank-corporation-aub",
+      "raw_text_path": "cache/resolutions/text_raw/2026-02-25-resolution-npc-23-052-vsc-vs-aub-4c79993604.txt",
+      "text_path": "cache/resolutions/text/2026-02-25-resolution-npc-23-052-vsc-vs-aub-4c79993604.txt",
+      "markdown_path": "content/resolutions/2026/npc-23-052-vsc-v-asia-united-bank-corporation-aub.md",
+      "excerpt": "Resolution dated 25 February 2026 in VSC v. Asia United Bank Corporation (AUB) (NPC 23-052)."
     }
   ]
 }

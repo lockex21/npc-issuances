@@ -7,6 +7,8 @@ draft: false
 Generated notes for **2025** NPC resolutions.
 
 ## Notes
+- [[resolutions/2025/npc-20-297-ctg-v-g-xchange-inc-and-globe-telecom-inc|NPC 20-297: CTG v. G-Xchange, Inc. and Globe Telecom, Inc.]]
+- [[resolutions/2025/npc-23-054-npc-23-055-npc-23-056-ewt-v-etb-ewt-v-lac-ewt-v-rbd|NPC 23-054, NPC 23-055, NPC 23-056: EWT v. ETB; EWT v. LAC; EWT v. RBD]]
 - [[resolutions/2025/npc-bn-18-094-in-re-orica-australia-pty-ltd|NPC BN 18-094: In re: Orica Australia Pty. Ltd.]]
 - [[resolutions/2025/npc-25-176-in-re-bsb-vs-meta-platforms-inc-facebook-philippines|NPC 25-176: BSB v. Meta Platforms Inc. (Facebook Philippines)]]
 - [[resolutions/2025/npc-bn-18-146-in-re-comelec-la-paz-abra|NPC BN 18-146: In re: COMELEC, La Paz, Abra]]

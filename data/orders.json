@@ -1,6 +1,6 @@
 {
   "source_page": "http://privacy.gov.ph/orders-2/",
-  "count": 73,
+  "count": 74,
   "records": [
     {
       "title": "CID CDO 25-001: In Re: The Matter of World App Processing Personal Information",
@@ -1421,6 +1421,24 @@
       "text_path": "cache/orders/text/cid-bn-17-043-2019-08-06-in-re-vulnerability-assessment-of-jollibeedelivery-com-order-568255f813.txt",
       "markdown_path": "content/orders/2019/cid-bn-17-043-in-re-vulnerability-assessment-of-jollibeedelivery-com.md",
       "excerpt": "On 05 November 2019, the Commission issued an Order with the following dispositive portion:",
+      "ocr_used": false
+    },
+    {
+      "title": "NPC BN 25-370: In re: Pearl Energy Philippines Operating, Inc.",
+      "reference_label": "NPC BN 25-370",
+      "source_url": "https://privacy.gov.ph/wp-content/uploads/2026/11/2026.07.31-Order-NPC-BN-25-370-Order-In-re-Pearl-Energy-Philippines-Operating-Inc.pdf",
+      "source_tags": [
+        "Energy, Breach Notification, Ransomware, NPC Circular 16-03, Personal Data Breach Management, Show Cause Order"
+      ],
+      "issue_date": "31 July 2026",
+      "issue_date_iso": "2026-07-31",
+      "year": "2026",
+      "slug": "npc-bn-25-370-in-re-pearl-energy-philippines-operating-inc",
+      "pdf_path": "cache/orders/pdfs/2026-07-31-order-npc-bn-25-370-order-in-re-pearl-energy-philippines-operating-inc-09aedd0ae1.pdf",
+      "raw_text_path": "cache/orders/text_raw/2026-07-31-order-npc-bn-25-370-order-in-re-pearl-energy-philippines-operating-inc-09aedd0ae1.txt",
+      "text_path": "cache/orders/text/2026-07-31-order-npc-bn-25-370-order-in-re-pearl-energy-philippines-operating-inc-09aedd0ae1.txt",
+      "markdown_path": "content/orders/2026/npc-bn-25-370-in-re-pearl-energy-philippines-operating-inc.md",
+      "excerpt": "Order dated 31 July 2026 in In re: Pearl Energy Philippines Operating, Inc. (NPC BN 25-370).",
       "ocr_used": false
     }
   ]

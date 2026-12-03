@@ -11,6 +11,7 @@ Auto-generated topic cluster for **Security**, covering the full corpus of laws,
 - [[laws/data-privacy-act-of-2012|Data Privacy Act of 2012 (Republic Act No. 10173)]]
 
 ## Issuances
+- [[issuances/2026/updated-guidelines-on-the-conduct-of-privacy-impact-assessment|Updated Guidelines on the Conduct of Privacy Impact Assessment]]
 - [[issuances/2026/grant-of-additional-period-to-submit-annual-security-incident-reports-for-the-year-2025|Grant of Additional Period to Submit Annual Security Incident Reports for the Year 2025]]
 - [[issuances/2026/clarification-on-the-submission-of-personal-data-breach-notification-through-data-breach-notification-management-system|Clarification on the Submission of Personal Data Breach Notification through Data Breach Notification Management System (Advisory No. 2026-02)]]
 - [[issuances/2025/guidelines-on-privacy-engineering-in-systems-life-cycle-processes|Guidelines on Privacy Engineering in Systems Life Cycle Processes (Advisory No. 2025-02)]]
@@ -84,6 +85,7 @@ Auto-generated topic cluster for **Security**, covering the full corpus of laws,
 - [[decisions/2017/ibc-vs-pbi|CID 17-K-004: IBC v. PBI]]
 
 ## Resolutions
+- [[resolutions/2026/npc-bn-19-110-in-re-renaissance-hotels-international-corporation-limited|NPC BN 19-110: In re: Renaissance Hotels International Corporation Limited]]
 - [[resolutions/2025/npc-bn-18-094-in-re-orica-australia-pty-ltd|NPC BN 18-094: In re: Orica Australia Pty. Ltd.]]
 - [[resolutions/2025/npc-bn-18-247-in-re-card-sme-bank-inc|NPC BN 18-247: In re: Card SME Bank Inc.]]
 - [[resolutions/2025/npc-bn-18-146-in-re-comelec-la-paz-abra|NPC BN 18-146: In re: COMELEC, La Paz, Abra]]
